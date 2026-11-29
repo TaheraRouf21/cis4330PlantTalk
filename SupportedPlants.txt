@@ -1,0 +1,73 @@
+# PlantTalk, Supported Plants
+
+Total searchable plants: 45
+
+## Flowers (21)
+1. Rose
+2. Sunflower
+3. Orchid
+4. Tulip
+5. Lavender
+6. Daisy
+7. Lotus
+8. Jasmine
+9. Hibiscus
+10. Dandelion
+11. Lily
+12. Peony
+13. Marigold
+14. Chrysanthemum
+15. Hydrangea
+16. Daffodil
+17. Poppy
+18. Violet
+19. Magnolia
+20. Gardenia
+21. Carnation
+
+## Trees (9)
+22. Cherry Blossom
+23. Oak Tree
+24. Maple Tree
+25. Pine Tree
+26. Palm Tree
+27. Willow Tree
+28. Eucalyptus
+29. Olive Tree
+30. Apple Tree
+
+## Herbs (7)
+31. Mint
+32. Basil
+33. Rosemary
+34. Thyme
+35. Sage
+36. Parsley
+37. Cilantro
+
+## Houseplants and Other Plants (8)
+38. Aloe Vera
+39. Cactus
+40. Bamboo
+41. Monstera
+42. Snake Plant
+43. Peace Lily
+44. Jade Plant
+45. Venus Flytrap
+
+## Alternative Search Terms
+- Aloe → Aloe Vera
+- Cherry Tree → Cherry Blossom
+- Oak → Oak Tree
+- Maple → Maple Tree
+- Pine → Pine Tree
+- Palm → Palm Tree
+- Willow → Willow Tree
+- Olive → Olive Tree
+- Apple → Apple Tree
+- Coriander → Cilantro
+- Swiss Cheese Plant → Monstera
+- Venus Fly Trap → Venus Flytrap
+
+## Unsupported Input Test
+Say "Pizza" to verify that the Plant Not Found message appears.

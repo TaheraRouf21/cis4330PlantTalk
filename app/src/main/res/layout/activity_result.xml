@@ -1,0 +1,61 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plant Results"
+        android:textSize="24sp"
+        android:layout_marginBottom="20dp"/>
+
+    <ImageView
+        android:id="@+id/imgPlant"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:contentDescription="Plant image"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:id="@+id/txtPlantName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plant Name"
+        android:textSize="22sp"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:id="@+id/txtScientificName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Scientific Name"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/txtClimate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Climate:"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/txtFunFact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fun Fact:"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
